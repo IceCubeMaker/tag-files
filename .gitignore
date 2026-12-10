@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Nix
+result
+result-*
+.direnv/
+
+# tagbrowser / tagfiles runtime state (index, tags, previews)
+*.db
+tags.json
